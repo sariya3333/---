@@ -1,0 +1,20 @@
+{
+  "charge_time": {
+    "target": "charge_time_hours",
+    "mae": 0.1383,
+    "r2": 0.9918,
+    "model": "/Users/kimheejae/ev-efficiency-project/models/charge_time_model.joblib"
+  },
+  "charge_cost": {
+    "target": "charge_cost_krw",
+    "mae": 420.1011,
+    "r2": 0.9892,
+    "model": "/Users/kimheejae/ev-efficiency-project/models/charge_cost_model.joblib"
+  },
+  "possible_distance": {
+    "target": "possible_distance_km",
+    "mae": 10.8339,
+    "r2": 0.976,
+    "model": "/Users/kimheejae/ev-efficiency-project/models/possible_distance_model.joblib"
+  }
+}
